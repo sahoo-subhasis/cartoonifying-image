@@ -24,8 +24,7 @@ cv2
 
 Download a python interpeter preferable a version beyond 3.0. Install the prerequisute libraries given above. Run vid.py file to cartonify your webcamp feed. Uncomment the last 2 lines of cartoonize.py and run to cartoonify an image.
 
-```
-$vid.py     
+```  
                     
 $cartoonize.py
 ```
@@ -35,22 +34,7 @@ $cartoonize.py
 ## Cartoon Output
 ![The Output Image of cartoonize.py](https://github.com/Shaashwat05/Cartoonify_reality/blob/master/cartoon.jpg)
 
-## Built With
 
-* [python](https://www.python.org/) - The software used
-## Author
-[![LinkedIn-profile](https://img.shields.io/badge/LinkedIn-Profile-teal.svg)](https://www.linkedin.com/in/shaashwat-agrawal-1904a117a/)
-
-* [**Shaashwat Agrawal**](https://github.com/Shaashwat05) 
-
-
-## Acknowledgments
-
-* Hat tip to anyone whose code was used
-
-## Documentation
-
-The entire documentation and explanation of code as well as concepts can be found in this article: https://iot4beginners.com/cartoonize-reality-with-opencv-and-raspberry-pi/
 
 
 
